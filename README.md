@@ -1,20 +1,22 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# All That Bakes – Bakery & Café Website
 
-# Run and deploy your AI Studio app
+A responsive website concept for All That Bakes, a French pâtisserie and café based in Bistupur, Jamshedpur.
 
-This contains everything you need to run your app locally.
+## Project Overview
+This project was developed as part of a Web Development academic assignment. It aims to create an engaging digital presence for a local bakery and café.
 
-View your app in AI Studio: https://ai.studio/apps/339156ba-08b5-4803-81a4-ad7513a990e1
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+- React
+- Vite
 
-## Run Locally
+## Live Website
+https://all-that-bakes-website.vercel.app/
 
-**Prerequisites:**  Node.js
+## Project Repository
+https://github.com/sandeepsingh989/All-that-bakes-website
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Deployment
+Hosted using Vercel.
