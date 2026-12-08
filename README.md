@@ -8,7 +8,7 @@ This project was developed as part of a Web Development academic assignment. It 
 ## Technologies Used
 - HTML
 - CSS
-- JavaScript
+- TypeScript
 - React
 - Vite
 
